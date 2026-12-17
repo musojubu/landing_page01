@@ -1,0 +1,22 @@
+# SeekAI (시크에이아이)
+
+> SeekAI(시크에이아이)는 B2B 기업 및 이커머스 브랜드가 ChatGPT, Perplexity, Gemini 등 생성형 AI 검색 답변에 가장 먼저 인용되고 추천되도록 돕는 AEO·GEO(AI 검색 최적화) 전문 마케팅 에이전시입니다.
+
+공식 도메인은 https://seekai.kr 이며, https://seekai.co.kr 은 같은 사이트로 연결됩니다.
+
+## 핵심 서비스
+- [AI Search Exposure Audit (진단)](https://seekai.kr/#audit): 주요 생성형 AI 모델 내 브랜드 언급률, 추천 점유율, 경쟁사 비교 정밀 진단. 1회성, 약 1~2주.
+- [AEO · GEO Full Setup (최적화)](https://seekai.kr/#setup): Schema/JSON-LD 구조화 데이터 적용, llms.txt 구축, AI 친화적 콘텐츠 및 FAQ 재설계. 프로젝트형, 약 4~8주.
+- [AI Share Retainer (모니터링)](https://seekai.kr/#retainer): 월간 AI 추천 점유율 트래킹, 신규 질문 대응 콘텐츠 발행, 할루시네이션 교정. 월간 구독형, 최소 3개월 권장.
+
+## 대상 업종
+- B2B 기업 (SaaS · 제조 · 컨설팅): 도입 검토 질문에 대응하는 기술 문서, 도입 사례, 전문 칼럼 구조화
+- 이커머스 브랜드 (D2C · 소비재 · 뷰티 · 건기식): 텍스트 기반 스펙·성분·FAQ 스키마, 외부 리뷰 인용 신호 강화
+
+## 자주 묻는 질문
+- [AEO·GEO와 SEO의 차이, 진단 범위, 효과 확인 시점](https://seekai.kr/#faq)
+
+## 문의 및 무료 진단
+- 웹사이트: https://seekai.kr
+- 이메일: contact@seekai.kr
+- 무료 AI 노출 간이 진단 신청: https://seekai.kr/#contact
